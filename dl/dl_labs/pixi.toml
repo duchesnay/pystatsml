@@ -1,0 +1,14 @@
+[workspace]
+name = "dl_labs"
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64", "osx-arm64", "osx-64"]
+
+[dependencies]
+python = "3.12.*"
+pytorch-cpu = "*"
+numpy = "*"
+matplotlib-base = "*"
+ipykernel = "*"
+
+[tasks]
+check = "python -c \"import sys, torch, numpy, matplotlib; print(sys.executable); print('torch', torch.__version__, '- OK')\""

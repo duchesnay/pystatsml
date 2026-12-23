@@ -1,0 +1,9 @@
+# The root .gitignore excludes .vscode/: keep the one of the labs
+!.vscode/
+
+# Python environment and downloaded data
+.pixi/
+data_fashion/
+
+# Personal copies of the notebooks
+my_*.ipynb
