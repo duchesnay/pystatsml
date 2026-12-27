@@ -40,7 +40,9 @@ You do not need to install Python yourself: pixi does it. This does not modify a
 
 ### 1.2 Install pixi
 
-Already installed? Go to 1.3. Otherwise, open a terminal and run **one** command.
+**Already installed?** The labs need pixi **0.70 or later**. Check with `pixi --version`, update with `pixi self-update` if needed, and go to 1.3.
+
+Otherwise, open a terminal and run **one** command.
 
 **Windows** (open *PowerShell* from the Start menu)
 
@@ -343,6 +345,7 @@ A good explanation of a modest result is better than a good result without an ex
 | `pixi` is not recognized, or *command not found* | Close **all** terminals and VS Code, open them again. If it still fails, restart the computer. |
 | `could not find pixi.toml` | You are not in the right folder. Go to `dl_labs` (1.3). |
 | `pixi run check` answers that the task `check` does not exist | You are at the root of the repository, or in another folder of it. Go to `dl_labs` (1.3). |
+| `unknown field 'workspace'`, or *The lock file version is 7, but only up to…* | Your pixi is too old. Run `pixi self-update`. If this fails, run the installation command of 1.2 again, then open a new terminal. |
 | `pixi install` says that your platform is not supported | The labs support Windows and Linux on Intel or AMD processors, and all Macs. On another processor (for example Windows on ARM), use Plan B. |
 | `ModuleNotFoundError: No module named 'torch'` | Wrong kernel. Select the environment of `.pixi` (2.3), and check with `import sys; print(sys.executable)`. |
 | The environment is not in the list of kernels | Check that you opened the **folder** `dl_labs` (2.1). Then press `Ctrl+Shift+P` (Mac: `Cmd+Shift+P`), run *Python: Select Interpreter* and choose the one in `.pixi`. If it is still missing, use `pixi run code .` (2.3). |
