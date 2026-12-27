@@ -25,3 +25,5 @@ younes/
 # pixi environments
 .pixi
 *.egg-info
+# Obsidian settings
+.obsidian/
